@@ -1,0 +1,190 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #002366;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.3);
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.sidebar .logo h1 {
+    font-size: 1.8rem;
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+.sidebar .logo span {
+    color: #00f5d4;
+}
+
+.menu-heading {
+    color: #b0b8c4;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 15px 0;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    margin: 10px 0;
+    background: linear-gradient(145deg, #1e2a3a, #16202e);
+    border-radius: 12px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4),
+                -4px -4px 8px rgba(255, 255, 255, 0.05);
+    transition: all 0.2s ease-in-out;
+}
+
+.nav-item i {
+    margin-right: 12px;
+    font-size: 1.2rem;
+}
+
+.nav-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.4),
+                -4px -4px 8px rgba(255, 255, 255, 0.05),
+                inset 2px 2px 4px rgba(255, 255, 255, 0.05);
+    background: linear-gradient(145deg, #00f5d4, #00c2a8);
+    color: #0d1b2a;
+}
+
+.nav-item:hover i {
+    color: #0d1b2a; 
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 40px;
+    background: #f4f6f9;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    border: 1px solid #ccc;
+    padding: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 10px;
+    background-color: #fafafa;
+    text-decoration: none;
+    color: #000;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* Charts and Calendar */
+.charts {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.chart {
+    flex: 2;
+    min-width: 300px;
+}
+
+.calendar {
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 10px;
+    min-width: 250px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.calendar-header button {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.calendar-header h3 {
+    margin: 0;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    margin-top: 10px;
+}
+
+.day {
+    padding: 5px;
+    margin: 1px;
+}
+
+.today {
+    background-color: lightblue;
+    border-radius: 50%;
+    font-weight: bold;
+    color: #000;
+}
+
+.note {
+    margin-top: 10px;
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 5px;
+    font-size: 12px;
+}

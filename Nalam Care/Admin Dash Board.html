@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="A_name.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <h1>Nalam<span>CARE</span></h1>
+        </div>
+        <div class="nav-menu">
+            <div class="menu-heading"></div>
+            <a href="Home.html" class="nav-item">
+                <i class="fas fa-chart-pie"></i>
+                <span>Home</span>
+            </a>
+            <a href="Admin Login.html" class="nav-item">
+                <i class="fas fa-users"></i>
+                <span>Admin</span>
+            </a>
+            <a href="patients.html" class="nav-item">
+                <i class="fas fa-procedures"></i>
+                <span>Patient</span>
+            </a>
+            <a href="Doctor login.html" class="nav-item">
+                <i class="fas fa-user-md"></i>
+                <span>Doctor</span>
+            </a>
+            <a href="pharmacist.html" class="nav-item">
+                <i class="fas fa-capsules"></i>
+                <span>Pharmacist</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="header">
+            <img src="https://cdn-icons-png.flaticon.com/512/1144/1144760.png" alt="Admin" class="profile-pic">
+            <h2>WELCOME “Admin Name”</h2>
+        </div>
+
+        <div class="search-bar">
+            <label for="search-id">Search by Id</label>
+            <input type="text" id="search-id">
+            <button onclick="search()"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <div class="cards">
+            <a href="Doctor dashboard.html" class="card" title="Doctors">
+                <img src="doctor.webp" alt="Doctors" />
+                <p>DOCTORS</p>
+            </a>
+            <a href="Patient Dashboard.html" class="card" title="Patients">
+                <img src="patient.webp" alt="Patients" />
+                <p>PATIENTS</p>
+            </a>
+            <a href="Pharmacist DashBoard.html" class="card" title="Pharmacist">
+                <img src="pharmacist.webp" alt="Pharmacist" />
+                <p>PHARMACIST</p>
+            </a>
+        </div>
+        
+
+        <button class="back-btn" onclick="goBack()">Back</button>
+    </main>
+</div>
+
+<script src="A_name.js"></script>
+
+</script>
+
+</body>
+</html>

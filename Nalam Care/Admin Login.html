@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NALAMCARE Admin Login</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+<div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <h1>Nalam<span>CARE</span></h1>
+        </div>
+        <div class="nav-menu">
+            <div class="menu-heading"></div>
+            <a href="Home.html" class="nav-item">
+                <i class="fas fa-chart-pie"></i>
+                <span>Home</span>
+            </a>
+            <a href="Admin Login.html" class="nav-item">
+                <i class="fas fa-users"></i>
+                <span>Admin</span>
+            </a>
+            <a href="patients.html" class="nav-item">
+                <i class="fas fa-procedures"></i>
+                <span>Patient</span>
+            </a>
+            <a href="Doctor login.html" class="nav-item">
+                <i class="fas fa-user-md"></i>
+                <span>Doctor</span>
+            </a>
+            <a href="pharmacist.html" class="nav-item">
+                <i class="fas fa-capsules"></i>
+                <span>Pharmacist</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h2>ADMIN Login</h2>
+        <div class="login-card">
+            <form id="loginForm">
+                <label for="username">Enter Username</label>
+                <input type="text" id="username" name="username" placeholder="Username" required />
+                
+                <label for="password">Enter Password</label>
+                <input type="password" id="password" name="password" placeholder="Password" required />
+                
+                <button type="submit" class="login-button">LOGIN</button>
+            </form>
+        </div>
+        <button id="backButton" class="back-button">Back</button>
+    </main>
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal-background" style="display:none;">
+    <div class="modal-content">
+        <h3 id="modalTitle"></h3>
+        <p id="modalMessage"></p>
+        <button id="modalCloseButton">OK</button>
+    </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

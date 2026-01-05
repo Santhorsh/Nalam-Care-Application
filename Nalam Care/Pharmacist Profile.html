@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pharmacist Profile</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="Pharmacist Profile.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <h1>NALAM<span>CARE</span></h1>
+    </div>
+    <nav class="nav-menu">
+      <a href="Home.html" class="nav-item">
+        <i class="fas fa-house"></i> Home
+      </a>
+      <a href="Admin Login.html" class="nav-item">
+        <i class="fas fa-user-shield"></i> Admin
+      </a>
+      <a href="Pharmacist DashBoard.html" class="nav-item active">
+        <i class="fas fa-prescription-bottle-medical"></i> Pharmacist
+      </a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="profile-card">
+      <h2 class="page-title">Pharmacist Profile</h2>
+      <div class="profile-image-container">
+        <img src="pharmacist-avatar.png" alt="Pharmacist Image" class="profile-image">
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-item"><span class="details-label">Name:</span> Mr. John Smith</div>
+        <div class="detail-item"><span class="details-label">N.I.C:</span> 912345678V</div>
+        <div class="detail-item"><span class="details-label">Email:</span> john.smith@nalamcare.com</div>
+        <div class="detail-item"><span class="details-label">Address:</span> 45 Wellness Ave, City, Country</div>
+        <div class="detail-item"><span class="details-label">Contact No:</span> +94 76 234 5678</div>
+        <div class="detail-item"><span class="details-label">D.O.B:</span> 1987-09-20</div>
+      </div>
+
+      <div class="action-button-container">
+        <button id="update-btn" class="action-button blue">
+          <i class="fas fa-edit"></i> Update
+        </button>
+        <button id="delete-btn" class="action-button red">
+          <i class="fas fa-trash"></i> Delete
+        </button>
+        <button id="send-mail-btn" class="action-button mail">
+          <i class="fas fa-envelope"></i> Send Mail Updates
+        </button>
+        <button id="back-btn" class="action-button gray">
+          <i class="fas fa-arrow-left"></i> Back
+        </button>
+      </div>
+    </div>
+  </main>
+  <script>
+    lucide.createIcons();
+</script>
+<script src="Pharmacist Profile.js"></script>
+
+</body>
+</html>

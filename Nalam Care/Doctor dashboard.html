@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NALAMCARE Doctor Dashboard</title>
+
+<!-- Link to CSS -->
+<link rel="stylesheet" href="doctor d.css" />
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+<div class="container">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+      <div class="logo">
+          <h1>NALAM <span>CARE</span></h1>
+      </div>
+
+      <nav class="nav-menu">
+          <a href="Home.html" class="nav-item">
+              <i class="fas fa-house-medical"></i> HOME
+          </a>
+          <a href="Admin Login.html" class="nav-item">
+              <i class="fas fa-user-gear"></i> ADMIN
+          </a>
+          <a href="Doctor dashboard.html" class="nav-item">
+              <i class="fas fa-user-doctor"></i> DOCTOR
+          </a>
+      </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+      <!-- Search Bar -->
+      <div class="search-bar">
+          <label for="searchId">Search by ID</label>
+          <div class="search-input">
+              <input type="text" id="searchId" placeholder="Enter ID">
+              <button id="searchBtn"><i class="fas fa-search"></i></button>
+          </div>
+      </div>
+
+      <!-- Action Cards -->
+      <div class="actions">
+          <div class="card" onclick="location.href='Add doctor.html'">
+              <i class="fas fa-file-medical"></i>
+              <p>Add New Doctors</p>
+          </div>
+          <div class="card" onclick="location.href='Doctor Availability.html'">
+              <i class="fas fa-calendar-alt"></i>
+              <p>Schedule Today Appointments</p>
+          </div>
+          <div class="card" onclick="location.href='Send mail.html'">
+              <i class="fas fa-envelope"></i>
+              <p>Send Mail Updates</p>
+          </div>
+      </div>
+
+      <!-- Back Button -->
+      <a href="Admin Dash Board.html" class="back-link">Back</a>
+  </main>
+</div>
+
+<script src="doctor d.js"></script>
+</body>
+</html>

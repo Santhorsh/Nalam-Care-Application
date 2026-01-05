@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Dashboard</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Link to CSS file if you prefer external -->
+  <link rel="stylesheet" href="Patient Dashboard.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="logo">
+        <h1>NALAM<span>CARE</span></h1>
+      </div>
+
+      <nav class="menu">
+        <a href="Home.html" class="nav-item">
+          <i class="fas fa-house"></i>
+          <span>Home</span>
+        </a>
+        <a href="Admin Login.html" class="nav-item">
+          <i class="fas fa-user-cog"></i>
+          <span>Admin</span>
+        </a>
+        <a href="Patient Dashboard.html" class="nav-item active">
+          <i class="fas fa-user-injured"></i>
+          <span>Patient</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Search Bar -->
+      <section class="search-bar">
+        <label for="search-id">Search by ID</label>
+        <div class="search-container">
+          <input type="text" id="search-id" placeholder="Enter Patient ID..." />
+          <button id="search-btn">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Action Cards -->
+      <section class="actions">
+        <div class="card" id="add-patient-card">
+          <i class="fas fa-user-plus fa-4x"></i>
+          <p>Add New Patient</p>
+        </div>
+
+        <div class="card" id="send-mail-card">
+          <i class="fas fa-envelope fa-4x"></i>
+          <p>Send Mail Updates</p>
+        </div>
+      </section>
+
+      <!-- Back Link -->
+      <div class="back-link">
+        <a href="Admin Dash Board.html">⬅ Back</a>
+      </div>
+    </main>
+  </div>
+
+  <!-- Optional JavaScript -->
+  <script src="Patient Dashboard.js"></script>
+</body>
+</html>

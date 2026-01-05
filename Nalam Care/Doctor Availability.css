@@ -1,0 +1,174 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f9;
+}
+
+/* Container */
+.container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Sidebar Container */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background-color: #002366;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.3);
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+  overflow-y: auto;
+}
+
+/* Logo */
+.sidebar .logo h1 {
+  font-size: 1.8rem;
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.sidebar .logo span {
+  color: #00f5d4;
+}
+
+/* Menu Heading */
+.menu-heading {
+  color: #b0b8c4;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 15px 0;
+}
+
+/* Nav Items (3D Buttons) */
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  margin: 10px 0;
+  background: linear-gradient(145deg, #1e2a3a, #16202e);
+  border-radius: 12px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4),
+              -4px -4px 8px rgba(255, 255, 255, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-item i {
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+/* Hover Effect for 3D Pop */
+.nav-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.4),
+              -4px -4px 8px rgba(255, 255, 255, 0.05),
+              inset 2px 2px 4px rgba(255, 255, 255, 0.05);
+  background: linear-gradient(145deg, #00f5d4, #00c2a8);
+  color: #0d1b2a;
+}
+
+.nav-item:hover i {
+  color: #0d1b2a;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  background: #f4f6f9;
+  overflow-y: auto;
+}
+
+/* Page Title */
+.main-content h1 {
+  color: #002366;
+  margin-bottom: 30px;
+}
+
+/* Back Button Fixed */
+.back-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ddd;
+  color: #002366;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  z-index: 1000;
+}
+
+.back-btn:hover {
+  background-color: #bbb;
+  color: #001a99;
+}
+
+/* Doctor Grid */
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+}
+
+/* Doctor Card */
+.doctor-card {
+  background-color: #fefefe;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.doctor-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.doctor-card p {
+  margin: 6px 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.doctor-card a {
+  display: inline-block;
+  margin-top: 12px;
+  text-decoration: none;
+  color: #0066cc;
+  font-weight: bold;
+}
+
+.doctor-card a:hover {
+  text-decoration: underline;
+}

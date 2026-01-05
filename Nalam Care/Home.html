@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NalamCare Dashboard</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<link rel="stylesheet" href="nalam.css" />
+</head>
+<body>
+<div class="container">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <h1>Nalam<span>CARE</span></h1>
+        </div>
+        <div class="nav-menu">
+            <div class="menu-heading"></div>
+            <a href="Home.html" class="nav-item">
+                <i class="fas fa-chart-pie"></i>
+                <span>Home</span>
+            </a>
+            <a href="Admin Login.html" class="nav-item">
+                <i class="fas fa-users"></i>
+                <span>Admin</span>
+            </a>
+            <a href="patients.html" class="nav-item">
+                <i class="fas fa-procedures"></i>
+                <span>Patient</span>
+            </a>
+            <a href="Doctor login.html" class="nav-item">
+                <i class="fas fa-user-md"></i>
+                <span>Doctor</span>
+            </a>
+            <a href="pharmacist.html" class="nav-item">
+                <i class="fas fa-capsules"></i>
+                <span>Pharmacist</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="cards">
+            <a href="Admin Login.html" class="card">
+                <img src="admin.jpg" alt="Admin" />
+                <p>ADMIN</p>
+            </a>
+            <a href="Doctor login.html" class="card">
+                <img src="doctor.jpg" alt="Doctor" />
+                <p>DOCTOR</p>
+            </a>
+            <a href="patients.html" class="card">
+                <img src="patients.jpg" alt="Patients" />
+                <p>PATIENTS</p>
+            </a>
+            <a href="pharmacist.html" class="card">
+                <img src="pharmacist.jpg" alt="Pharmacist" />
+                <p>PHARMACIST</p>
+            </a>
+        </div>
+
+
+        <div class="charts">
+            <div class="chart">
+                <canvas id="barChart"></canvas>
+            </div>
+            <div class="calendar" id="calendar"></div>
+        </div>
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="nalam.js"></script>
+</body>
+</html>

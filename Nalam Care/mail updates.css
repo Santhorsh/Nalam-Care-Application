@@ -1,0 +1,164 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f9;
+  display: flex;
+}
+
+/* Container */
+.container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background-color: #002366;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-shadow: 4px 0 15px rgba(0,0,0,0.3);
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+/* Logo */
+.sidebar .logo h1 {
+  font-size: 1.8rem;
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.sidebar .logo span {
+  color: #00f5d4;
+}
+
+/* Menu Heading */
+.menu-heading {
+  color: #b0b8c4;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 15px 0;
+}
+
+/* Nav Items (3D Buttons) */
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  margin: 10px 0;
+  background: linear-gradient(145deg, #1e2a3a, #16202e);
+  border-radius: 12px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  box-shadow: 4px 4px 8px rgba(0,0,0,0.4),
+              -4px -4px 8px rgba(255,255,255,0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-item i {
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+.nav-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 6px 6px 10px rgba(0,0,0,0.4),
+              -4px -4px 8px rgba(255,255,255,0.05),
+              inset 2px 2px 4px rgba(255,255,255,0.05);
+  background: linear-gradient(145deg, #00f5d4, #00c2a8);
+  color: #0d1b2a;
+}
+
+.nav-item:hover i {
+  color: #0d1b2a;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Page Title */
+.main-content h1 {
+  color: #002366;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* Mail Body */
+.mail-body label {
+  font-weight: 500;
+  margin-bottom: 10px;
+  display: block;
+  color: #333;
+}
+
+.mail-body textarea {
+  width: 100%;
+  height: 300px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  resize: none;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.actions button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Back Button */
+.back-btn {
+  background-color: #eee;
+  color: #333;
+}
+.back-btn:hover {
+  background-color: #ddd;
+}
+
+/* Send Button */
+.send-btn {
+  background-color: #0a3a9e;
+  color: white;
+}
+.send-btn:hover {
+  background-color: #0741bf;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; border-radius: 0; flex-direction: row; justify-content: space-around; padding: 15px; }
+  .main-content { padding: 20px; }
+  .actions { flex-direction: column; align-items: stretch; }
+}

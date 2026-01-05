@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Profile</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="Patient Profile.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        crossorigin="anonymous">
+</head>
+<body class="flex flex-col md:flex-row min-h-screen">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <h1>Nalam<span>CARE</span></h1>
+    </div>
+    <div class="nav-menu">
+      <div class="menu-heading"></div>
+      <a href="Home.html" class="nav-item">
+        <i class="fas fa-house"></i><span>Home</span>
+      </a>
+      <a href="Admin Login.html" class="nav-item">
+        <i class="fas fa-user-shield"></i><span>Admin</span>
+      </a>
+      <a href="Patient Dashboard.html" class="nav-item">
+        <i class="fas fa-user-injured"></i><span>Patient</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="profile-card">
+      <!-- Page title now INSIDE the card -->
+      <h1 class="page-title">Patient Profile</h1>
+
+      <div class="profile-image-container">
+        <img src="patient-avatar.png" alt="Patient Image" class="profile-image">
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-item"><span class="details-label">Name:</span> Ms. Jane Doe</div>
+        <div class="detail-item"><span class="details-label">N.I.C:</span> 987654321V</div>
+        <div class="detail-item"><span class="details-label">Email:</span> jane.doe@nalamcare.com</div>
+        <div class="detail-item"><span class="details-label">Address:</span> 123 Health Street, City, Country</div>
+        <div class="detail-item"><span class="details-label">Contact No:</span> +94 71 123 4567</div>
+        <div class="detail-item"><span class="details-label">D.O.B:</span> 1992-04-15</div>
+      </div>
+
+      <div class="action-button-container">
+        <button id="update-btn" class="action-button blue">
+          <i class="fas fa-edit"></i> Update
+        </button>
+        <button id="delete-btn" class="action-button red">
+          <i class="fas fa-trash"></i> Delete
+        </button>
+        <button id="send-mail-btn" class="action-button mail">
+          <i class="fas fa-envelope"></i> Send Mail Updates
+        </button>
+        <button id="back-btn" class="action-button gray">
+          <i class="fas fa-arrow-left"></i> Back
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="Patient Profile.js"></script>
+</body>
+</html>

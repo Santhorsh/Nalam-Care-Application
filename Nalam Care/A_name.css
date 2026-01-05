@@ -1,0 +1,209 @@
+/* Reset & Box-sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar (curved right edge) */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #002366;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    /* Rounded right edge */
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    /* keep a crisp shadow */
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.35);
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    /* optional inner gloss for depth */
+    position: relative;
+}
+
+/* Decorative curved highlight to make the edge look seamless & modern */
+.sidebar::after {
+    content: "";
+    position: absolute;
+    right: -60px;              /* push outward so curve is visible */
+    top: 0;
+    width: 120px;
+    height: 100%;
+    background: radial-gradient(circle at 10% 50%, rgba(255,255,255,0.03), rgba(255,255,255,0.00) 35%);
+    transform: skewX(-10deg);
+    pointer-events: none;
+}
+
+/* Logo */
+.sidebar .logo h1 {
+    font-size: 1.8rem;
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+.sidebar .logo span {
+    color: #00f5d4;
+}
+
+/* Menu Heading */
+.menu-heading {
+    color: #b0b8c4;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 15px 0;
+}
+
+/* Nav Items */
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    margin: 10px 0;
+    background: linear-gradient(145deg, #1e2a3a, #16202e);
+    border-radius: 12px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    box-shadow: 4px 4px 8px rgba(0,0,0,0.4),
+                -4px -4px 8px rgba(255,255,255,0.05);
+    transition: all 0.2s ease-in-out;
+}
+.nav-item i {
+    margin-right: 12px;
+    font-size: 1.2rem;
+}
+.nav-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 6px 6px 10px rgba(0,0,0,0.4),
+                -4px -4px 8px rgba(255,255,255,0.05),
+                inset 2px 2px 4px rgba(255,255,255,0.05);
+    background: linear-gradient(145deg, #00f5d4, #00c2a8);
+    color: #0d1b2a;
+}
+.nav-item:hover i {
+    color: #0d1b2a;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center content */
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    width: 100%;
+    justify-content: center; /* center header */
+}
+.header .profile-pic {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.header h2 {
+    font-size: 1.5rem;
+    color: #002366;
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    width: 100%;
+    justify-content: center;
+}
+.search-bar input {
+    padding: 15px 20px;
+    font-size: 20px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    width: 400px;
+    max-width: 80%;
+}
+.search-bar button {
+    margin-left: 15px;
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    background-color: #002366;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.search-bar button:hover {
+    background-color: #001a4d;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+.card {
+    text-align: center;
+    cursor: pointer;
+    padding: 30px;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 200px;
+}
+.card img {
+    width: 150px;
+    height: 150px;
+}
+.card p {
+    margin-top: 15px;
+    font-weight: 700;
+    font-size: 18px;
+    color: #002366;
+}
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.25);
+}
+
+/* Back Button */
+.back-btn {
+    align-self: center;
+    padding: 12px 30px;
+    border-radius: 10px;
+    background-color: #eee;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-size: 16px;
+}
+.back-btn:hover {
+    background-color: #ddd;
+}

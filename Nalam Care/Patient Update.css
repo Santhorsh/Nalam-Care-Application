@@ -1,0 +1,196 @@
+/* Reset & Box-sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Body */
+  body {
+    font-family: "Poppins", sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #002366;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 4px 0 15px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+  }
+  
+  .logo h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .logo span {
+    color: #00f5d4;
+  }
+  
+  .nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    background: #1a2345;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  
+  .nav-item i {
+    margin-right: 10px;
+    font-size: 1.2rem;
+  }
+  
+  .nav-item i { margin-right: 12px; }
+    .nav-item:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(145deg, #00f5d4, #00c2a8);
+      color: #0d1b2a;
+      box-shadow: 6px 6px 10px rgba(0,0,0,0.4),
+                  -4px -4px 8px rgba(255,255,255,0.05),
+                  inset 2px 2px 4px rgba(255,255,255,0.05);
+    }
+    .nav-item:hover i { color: #0d1b2a; }
+  /* Main content */
+  .main-content {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Form Container */
+  .form-container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 800px;
+  }
+  
+  .form-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #002366;
+  }
+  
+  /* Form Columns */
+  .form-columns {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .column {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .column label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #002366;
+  }
+  
+  .column input[type="text"],
+  .column input[type="email"],
+  .column input[type="tel"],
+  .column input[type="date"],
+  .column input[type="file"] {
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+  }
+  
+  /* Buttons */
+  .button-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 15px;
+  }
+  
+  .update-button {
+    background-color: #002366;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+  }
+  
+  .update-button:hover { background-color: #001a4d; }
+  
+  .delete-button {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+  }
+  
+  .delete-button:hover { background-color: #c82333; }
+  
+  .back-button {
+    background-color: #6c757d;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+  }
+  
+  .back-button:hover { background-color: #5a6268; }
+  
+  button i {
+    margin-left: 8px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .sidebar { width: 100%; height: auto; border-radius: 0 0 15px 15px; }
+    .logo h1 { font-size: 1.3rem; }
+    .form-columns { flex-direction: column; }
+    .button-group { flex-direction: column; }
+  }
+  

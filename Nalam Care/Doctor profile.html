@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Profile</title>
+  <link rel="stylesheet" href="DoctorProfile.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">
+      <h1>NALAM<span>CARE</span></h1>
+    </div>
+    <nav class="nav-menu">
+      <a href="Home.html" class="nav-item"><i class="fas fa-chart-pie"></i> Home</a>
+      <a href="Admin Login.html" class="nav-item"><i class="fas fa-users"></i> Admin</a>
+      <a href="Doctor dashboard.html" class="nav-item"><i class="fas fa-user-md"></i> Doctor</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="profile-card">
+      <div class="profile-image-container">
+        <img src="doctor-avatar.png" alt="Doctor Image" class="profile-image">
+      </div>
+
+      <h1 class="doctor-name">Dr. Jane Doe</h1>
+
+      <div class="details-grid">
+        <div class="detail-item"><span class="details-label">N.I.C:</span> 901234567V</div>
+        <div class="detail-item"><span class="details-label">Register No:</span> DR00123</div>
+        <div class="detail-item"><span class="details-label">Email:</span> jane.doe@nalamcare.com</div>
+        <div class="detail-item"><span class="details-label">Address:</span> 123 Health St, City</div>
+        <div class="detail-item"><span class="details-label">Contact No:</span> +94 77 123 4567</div>
+        <div class="detail-item"><span class="details-label">Position:</span> General Practitioner</div>
+        <div class="detail-item"><span class="details-label">B.O.D:</span> 1985-05-15</div>
+      </div>
+
+      <div class="action-button-container">
+        <a href="Doctor Update.html" class="action-button blue"><i class="fas fa-edit"></i> Update</a>
+        <a href="DeleteDoctor.html" class="action-button red"><i class="fas fa-trash"></i> Delete</a>
+        <a href="Send mail.html" class="action-button mail"><i class="fas fa-envelope"></i> Send Mail</a>
+        <a href="Doctord dashboard.html" class="action-button gray"><i class="fas fa-arrow-left"></i> Back</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="DoctorProfile.js"></script>
+</body>
+</html>

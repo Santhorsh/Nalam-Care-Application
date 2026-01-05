@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Doctor Availability</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+  <link rel="stylesheet" href="Doctor Availability.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div class="logo">
+        <h1>Nalam<span>CARE</span></h1>
+      </div>
+      <div class="nav-menu">
+        <div class="menu-heading"></div>
+        <a href="Home.html" class="nav-item">
+          <i class="fas fa-chart-pie"></i>
+          <span>Home</span>
+        </a>
+        <a href="Admin Login.html" class="nav-item">
+          <i class="fas fa-users"></i>
+          <span>Admin</span>
+        </a>
+        <a href="Doctor dashboard.html" class="nav-item">
+          <i class="fas fa-user-md"></i>
+          <span>Doctor</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Main content -->
+    <main class="main-content">
+      <button id="back-button" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Back
+      </button>
+
+      <h1>Doctor Availability</h1>
+
+      <div class="doctor-grid" id="doctor-list">
+        <!-- Doctors inserted here by JS -->
+      </div>
+    </main>
+  </div>
+
+  <script src="Doctor Availability.js"></script>
+  <script>
+    // Back button handler
+    document
+      .getElementById("back-button")
+      .addEventListener("click", () => history.back());
+  </script>
+</body>
+</html>
